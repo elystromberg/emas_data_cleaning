@@ -1,0 +1,34 @@
+# --- Respondent data: never commit ---
+raw_data/
+iat_data/
+clean_data/
+
+# Data files anywhere else in the project (e.g. imported-data2.rds from script 01)
+*.rds
+*.RData
+*.rda
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sav
+*.dta
+
+# Allow a synthetic example dataset, if you add one
+!example_data/
+!example_data/**
+
+# --- Third-party lookup files: download from source (see README) ---
+eu_postcodes/
+uk_postcodes/
+us_zipcodes/
+
+# --- R and RStudio ---
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.Renviron
+
+# --- System files ---
+.DS_Store
+Thumbs.db
